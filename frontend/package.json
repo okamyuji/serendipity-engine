@@ -18,17 +18,17 @@
     "test:e2e:debug": "playwright test --debug"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.24",
-    "@tanstack/react-query": "^5.108.9",
+    "@hookform/resolvers": "^7.0.29",
+    "@tanstack/react-query": "^5.108.10",
     "@xyflow/react": "^13.1.0",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.94.0",
     "react-router-dom": "^7.18.8",
     "reactflow": "^11.11.4",
     "zod": "^4.6.7",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
@@ -39,15 +39,15 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitest/ui": "^5.1.2",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jsdom": "^31.3.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }
